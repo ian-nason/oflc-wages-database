@@ -504,6 +504,32 @@ def main() -> int:
     report["gates"]["B_losslessness"] = "PASS"
     report["gates"]["C_structure"] = "PASS"
     report["gates"]["D_label_semantics"] = "PASS"
+
+    # datapond dictionary convention: _metadata + _columns
+    sys.path.insert(0, "/home/inason/datapond-maintenance/datapond-build/src")
+    from datapond_build.metadata import ensure_metadata, build_columns_table
+    ensure_metadata(con, descriptions={
+        "schedule_wages": "OFLC prevailing-wage schedule rows, one per vintage x family (ALC "
+                          "all-industries / EDC ACWIA educational) x source CSV row; levels I-IV "
+                          "+ H-2 average in SOURCE units; geo_lvl is a geography indicator, "
+                          "NOT a wage level",
+        "geography": "Wage-area -> county/town composition per vintage (many-to-many), with "
+                     "the vintage's July 1-June 30 validity interval",
+        "soc_occupations": "OES/SOC occupation codes, titles, descriptions per vintage",
+        "onet_soc_crosswalk": "O*NET <-> OES/SOC occupation bridge per vintage with validity interval",
+        "onet_occupations": "O*NET occupation detail incl. job zone (vintages that shipped Onet_Occs.csv)",
+        "acwia_crosswalk": "ACWIA O*NET -> OES/SOC crosswalk workbooks; as_of distinguishes in-vintage editions",
+        "occupation_education": "Education-level workbook sheets per vintage, verbatim",
+        "occupation_job_zones": "Job-zone workbook sheets per vintage, verbatim",
+        "qa_value_roundtrip": "Wage values whose decimal parse failed exact round-trip (expected empty)",
+        "sources": "Per retained member file: zip URL/sha256/bytes/retrieval, member sha256, load disposition",
+    }, source_url=DOWNLOAD_PAGE,
+       license="US government work (DOL OFLC wage library; public domain)")
+    build_columns_table(con, join_hints={
+        "area": "join geography.area within the same wage_year",
+        "soc_code": "OES/SOC NN-NNNN; join soc_occupations/onet_soc_crosswalk within wage_year",
+        "wage_year": "vintage key: 'YYYY-YY', valid July 1-June 30",
+    }, quiet=True)
     con.close()
 
     if args.validation_out:
