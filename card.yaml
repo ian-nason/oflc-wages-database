@@ -1,0 +1,52 @@
+repo: Nason/oflc-wages-database
+file: oflc_wages.duckdb
+pretty_name: OFLC Prevailing Wage Schedules (wage years 2021-22 through 2026-27)
+license: other
+license_name: us-government-public-domain
+license_link: https://www.dol.gov/general/aboutdol/copyright
+tags: [dol, oflc, prevailing-wage, wages, h-1b, perm, flag-dol-gov, occupations, counties, public-data, duckdb]
+size_category: 1M<n<10M
+alias: db
+intro: |
+  The DOL Office of Foreign Labor Certification prevailing-wage schedule
+  library — all six wage-year vintages July 2021–June 2022 through July
+  2026–June 2027 from flag.dol.gov — as one queryable DuckDB, verbatim.
+  Both schedule families are kept separate per vintage: **ALC** (all
+  industries, used for most prevailing-wage determinations) and **EDC**
+  (ACWIA educational/research institutions only). Every schedule row keeps a
+  lossless source key (vintage, family, CSV line); decimal wage values are
+  proven to round-trip to the source strings. The county/town composition of
+  wage areas (`geography`) and the O*NET↔SOC and ACWIA occupation crosswalks
+  are versioned per vintage with validity intervals.
+
+  **Read the semantics:** `geo_lvl` is a geography-level indicator, NOT a
+  wage level; `average` is the H-2 average and not a valid H-1B/PERM wage
+  level; rows labeled `High Wage` have NULL levels with an average present
+  by design; `Annual Wage` rows are annual salaries while most wages are
+  hourly (the label column only exists from the 2023-24 vintage on — the
+  earlier convention lives in the technical release notes retained in the
+  builder repo). Wage years run July 1–June 30; the 2025-26 vintage here is
+  the **August 1, 2025 revision**, the only edition the live site
+  distributes.
+quick_start_sql: |
+  -- Level II all-industries hourly wage for software developers (15-1252)
+  -- in each county of the San Jose metro area, 2026-27 wage year
+  SELECT wage_year, area, county_town_name, soc_code,
+         level1, level2, level3, level4, label
+  FROM db.county_schedule_wages
+  WHERE schedule_family = 'ALC' AND soc_code = '15-1252'
+    AND wage_year = '2026-27' AND state_ab = 'CA'
+    AND area_name LIKE 'San Jose%';
+footer: |
+  **Source:** DOL Office of Foreign Labor Certification wage-data downloads
+  (https://flag.dol.gov/wage-data/wage-data-downloads), retrieved
+  2026-12-22T23:28:22Z UTC; six vintage zips pinned by SHA-256 in the release
+  manifest and the `sources` table (OFLC_Wages_2021-22.zip …
+  OFLC_Wages_2026-27.zip; the 2026-27 zip is 12,652,309 bytes, sha256
+  edc01f64e2f805efe577337935e5c664adbd93d3135750aff8015fefe805f08f). Each
+  release replaces the whole snapshot. Technical release notes PDFs and
+  source readmes are retained in the builder repo under
+  `evidence/technical-notes/`.
+
+  Build pipeline, QA gates and documentation:
+  https://github.com/ian-nason/oflc-wages-database

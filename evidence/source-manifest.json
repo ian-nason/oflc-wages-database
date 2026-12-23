@@ -1,0 +1,13 @@
+{
+  "page": "https://flag.dol.gov/wage-data/wage-data-downloads",
+  "retrieved_utc": "2026-12-22T23:28:22Z",
+  "coverage": {"from": "2021-07-01", "to": "2027-06-30"},
+  "files": [
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2021-22.zip", "sha256": "348f2dcdb6ec8261673c5de0168c678abf129f3d9d9dd94309c8da7ee0341a48", "bytes": 12234737, "edition": "2021-07-01"},
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2022-23.zip", "sha256": "42e249436c7c00c27b648fde9f89e3fcde94eeca8741e9dbc5e50e54ab5ed26e", "bytes": 13461496, "edition": "2022-07-01"},
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2023-24.zip", "sha256": "fda6dfed3e5567ecdcca1fe30a3660ea66bfe38495d51cad5dccd28546255246", "bytes": 13679137, "edition": "2023-07-01"},
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2024-25.zip", "sha256": "557db84a3a29864e02d6dc8202d1d01b02770bbb3fa50dc1e586a2844c4858d4", "bytes": 12412599, "edition": "2024-07-01"},
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2025-26.zip", "sha256": "3c547da5f0ba89ece287e00172d9984a4309759f6389949feaf5c4e95650b5c9", "bytes": 12273745, "edition": "2025-08-01", "note": "live file IS the August 1, 2025 revision; superseded 2025-07-01 original not distributed on the live site"},
+    {"url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2026-27.zip", "sha256": "edc01f64e2f805efe577337935e5c664adbd93d3135750aff8015fefe805f08f", "bytes": 12652309, "edition": "2026-07-01"}
+  ]
+}

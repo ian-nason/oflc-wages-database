@@ -1,0 +1,288 @@
+{
+  "gates": {
+    "A_source_identity": "PASS",
+    "B_losslessness": "PASS",
+    "C_structure": "PASS",
+    "D_label_semantics": "PASS"
+  },
+  "per_vintage": {
+    "2021-22": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 437593,
+          "qa_roundtrip": 0,
+          "labels": null
+        },
+        "EDC_Export.csv": {
+          "rows": 307008,
+          "qa_roundtrip": 0,
+          "labels": null
+        },
+        "Geography.csv": {
+          "rows": 4988
+        },
+        "oes_soc_occs.csv": {
+          "rows": 863
+        },
+        "xwalk_plus.csv": {
+          "rows": 1110
+        },
+        "Onet_Occs.csv": {
+          "rows": 1090
+        },
+        "Wage Year 2021-22 ACWIA Crosswalks.xlsx": {
+          "rows": 32
+        }
+      }
+    },
+    "2022-23": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 451984,
+          "qa_roundtrip": 0,
+          "labels": null
+        },
+        "EDC_Export.csv": {
+          "rows": 322998,
+          "qa_roundtrip": 0,
+          "labels": null
+        },
+        "Geography.csv": {
+          "rows": 4988
+        },
+        "oes_soc_occs.csv": {
+          "rows": 988
+        },
+        "xwalk_plus.csv": {
+          "rows": 1017
+        },
+        "Onet_Occs.csv": {
+          "rows": 1258
+        },
+        "July 2022 Through June 2023 Wage Year Education Level Data.xlsx [All SOC Codes (Education)]": {
+          "rows": 997
+        },
+        "July 2022 Through June 2023 Wage Year Job Zone Data.xlsx [All SOC Codes (Job Zones)]": {
+          "rows": 997
+        },
+        "Wage Year 2022-23 ACWIA Crosswalks.xlsx": {
+          "rows": 33
+        }
+      }
+    },
+    "2023-24": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 451984,
+          "qa_roundtrip": 0,
+          "labels": {
+            "": 413003,
+            "Annual Wage": 33020,
+            "High Wage": 5899,
+            "No Leveled Wage": 62
+          }
+        },
+        "EDC_Export.csv": {
+          "rows": 322998,
+          "qa_roundtrip": 0,
+          "labels": {
+            "High Wage": 525,
+            "": 276600,
+            "Annual Wage": 28782,
+            "No ACWIA": 17036,
+            "No Leveled Wage": 55
+          }
+        },
+        "Geography.csv": {
+          "rows": 4988
+        },
+        "oes_soc_occs.csv": {
+          "rows": 987
+        },
+        "xwalk_plus.csv": {
+          "rows": 1367
+        },
+        "Onet_Occs.csv": {
+          "rows": 1258
+        },
+        "July-2023-through-June-2024-Wage-Year-Education-Data.xlsx [All SOC Codes (Education)]": {
+          "rows": 997
+        },
+        "July-2023-through-June-2024-Wage-Year-Job-Zones-Data.xlsx [All SOC Codes (Job Zones)]": {
+          "rows": 997
+        },
+        "Wage Year 2023-24 ACWIA Crosswalks.xlsx": {
+          "rows": 37
+        }
+      }
+    },
+    "2024-25": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 451984,
+          "qa_roundtrip": 0,
+          "labels": {
+            "": 413272,
+            "No Leveled Wage": 98,
+            "Annual Wage": 33020,
+            "High Wage": 5594
+          }
+        },
+        "EDC_Export.csv": {
+          "rows": 322998,
+          "qa_roundtrip": 0,
+          "labels": {
+            "": 276176,
+            "Annual Wage": 28782,
+            "High Wage": 404,
+            "No ACWIA": 17636
+          }
+        },
+        "Geography.csv": {
+          "rows": 4991
+        },
+        "oes_soc_occs.csv": {
+          "rows": 848
+        },
+        "xwalk_plus.csv": {
+          "rows": 997
+        },
+        "Onet_Occs.csv": {
+          "rows": 1016
+        },
+        "Wage Year 2024-25 ACWIA Crosswalks as of July 2024.xlsx": {
+          "rows": 37
+        },
+        "Wage Year 2024-25 ACWIA Crosswalks as of June 2025.xlsx": {
+          "rows": 50
+        }
+      }
+    },
+    "2025-26": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 449440,
+          "qa_roundtrip": 0,
+          "labels": {
+            "": 410710,
+            "Annual Wage": 32828,
+            "High Wage": 5829,
+            "No Leveled Wage": 73
+          }
+        },
+        "EDC_Export.csv": {
+          "rows": 321180,
+          "qa_roundtrip": 0,
+          "labels": {
+            "High Wage": 392,
+            "": 275168,
+            "Annual Wage": 28620,
+            "No ACWIA": 17000
+          }
+        },
+        "Geography.csv": {
+          "rows": 3275
+        },
+        "oes_soc_occs.csv": {
+          "rows": 848
+        },
+        "xwalk_plus.csv": {
+          "rows": 997
+        },
+        "Wage Year 2025-26 ACWIA Crosswalks as of July 2025.xlsx": {
+          "rows": 47
+        },
+        "Wage Year 2025-26 Appendix A, Job Zone, and Education.xlsx [Appendix A SOC Codes]": {
+          "rows": 405
+        },
+        "Wage Year 2025-26 Appendix A, Job Zone, and Education.xlsx [All SOC Codes (Job Zones)]": {
+          "rows": 997
+        },
+        "Wage Year 2025-26 Appendix A, Job Zone, and Education.xlsx [All SOC Codes (Education)]": {
+          "rows": 997
+        }
+      }
+    },
+    "2026-27": {
+      "files": {
+        "ALC_Export.csv": {
+          "rows": 449440,
+          "qa_roundtrip": 0,
+          "labels": {
+            "": 410620,
+            "Annual Wage": 32299,
+            "High Wage": 5866,
+            "No Leveled Wage": 655
+          }
+        },
+        "EDC_Export.csv": {
+          "rows": 321180,
+          "qa_roundtrip": 0,
+          "labels": {
+            "High Wage": 1651,
+            "": 271275,
+            "Annual Wage": 28620,
+            "No ACWIA": 19634
+          }
+        },
+        "Geography.csv": {
+          "rows": 3275
+        },
+        "oes_soc_occs.csv": {
+          "rows": 848
+        },
+        "xwalk_plus.csv": {
+          "rows": 997
+        },
+        "Wage Year 2026-27 ACWIA Crosswalks as of July 2026.xlsx": {
+          "rows": 45
+        },
+        "Wage Year 2026-27 Appendix A, Job Zone, and Education.xlsx [Appendix A SOC Codes]": {
+          "rows": 405
+        },
+        "Wage Year 2026-27 Appendix A, Job Zone, and Education.xlsx [All SOC Codes (Job Zones)]": {
+          "rows": 997
+        },
+        "Wage Year 2026-27 Appendix A, Job Zone, and Education.xlsx [All SOC Codes (Education)]": {
+          "rows": 997
+        }
+      }
+    }
+  },
+  "counts": {
+    "schedule_wages": 4610787,
+    "geography": 26505,
+    "soc_occupations": 5382,
+    "onet_soc_crosswalk": 6485,
+    "onet_occupations": 4622,
+    "acwia_crosswalk": 281,
+    "occupation_education": 4798,
+    "occupation_job_zones": 3988,
+    "qa_value_roundtrip": 0,
+    "sources": 57
+  },
+  "label_totals": {
+    "": 2746824,
+    "Annual Wage": 245971,
+    "High Wage": 26160,
+    "No Leveled Wage": 943,
+    "No ACWIA": 71306
+  },
+  "non_utf8_source_files": {
+    "/home/inason/datapond-scratch/run-20261222-fable/atlas/downloads/oflc/ext/2021-22/Geography.csv": "cp437",
+    "/home/inason/datapond-scratch/run-20261222-fable/atlas/downloads/oflc/ext/2021-22/oes_soc_occs.csv": "cp1252",
+    "/home/inason/datapond-scratch/run-20261222-fable/atlas/downloads/oflc/ext/2022-23/oes_soc_occs.csv": "cp1252",
+    "/home/inason/datapond-scratch/run-20261222-fable/atlas/downloads/oflc/ext/2023-24/Geography.csv": "cp437",
+    "/home/inason/datapond-scratch/run-20261222-fable/atlas/downloads/oflc/ext/2023-24/oes_soc_occs.csv": "cp1252"
+  },
+  "csv_width_repairs": {
+    "2021-22/oes_soc_occs.csv": 55,
+    "2022-23/oes_soc_occs.csv": 17,
+    "2023-24/oes_soc_occs.csv": 17
+  },
+  "join_key_trims": {
+    "2022-23/ALC_Export.csv:Area": 413,
+    "2023-24/ALC_Export.csv:Area": 413,
+    "2024-25/Geography.csv:CountyTownName": 1
+  }
+}
